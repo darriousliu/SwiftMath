@@ -1,0 +1,37 @@
+# Kotlin Build Files
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+.gradletasknamecache
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android Studio
+local.properties
+.DS_Store
+
+# Kotlin Compiled Files
+*.kotlin_module
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+
+# Platform specific builds (will be created later)
+platforms/android/build/
+platforms/ios/build/
+platforms/jvm/build/
+platforms/js/build/
